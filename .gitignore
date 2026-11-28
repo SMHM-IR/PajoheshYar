@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.spec
+build/
+dist/
+*.log
+.DS_Store
+Thumbs.db
+data/*.db-journal
+data/*.db
+.venv/
+venv/
+installer_output/
+*.db-shm
+*.db-wal
+# Python tools
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment
+.env
+.env.*
