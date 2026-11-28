@@ -126,14 +126,14 @@ Tkinter به‌تنهایی شکل‌دهی حروف فارسی و الگوری�
 ## Screenshots
 
 ### Dashboard
-![PajoheshYar Dashboard](screenshots/P-1.png)
+![PajoheshYar Dashboard](screenshots/P-1.PNG)
 
 ### Resource Management
-![Resource Management](screenshots/P-2.png)
+![Resource Management](screenshots/P-2.PNG)
 
 ### Research Notes
-![Research Notes](screenshots/P-3.png)
+![Research Notes](screenshots/P-3.PNG)
 
 ### Research Reports
-![Research Reports](screenshots/P-4.png)
+![Research Reports](screenshots/P-4.PNG)
 
