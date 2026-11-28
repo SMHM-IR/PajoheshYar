@@ -121,3 +121,19 @@ PajoheshYar/
 ## نکته درباره فارسی
 
 Tkinter به‌تنهایی شکل‌دهی حروف فارسی و الگوریتم دوجهته را به‌طور کامل انجام نمی‌دهد. فایل `gui/rtl.py` از دو کتابخانه `arabic-reshaper` و `python-bidi` برای اتصال حروف، راست‌به‌چپ‌کردن متن و حفظ ترتیب عبارت‌های انگلیسی و عددها استفاده می‌کند. متن اصلی هنگام ذخیره‌سازی در پایگاه داده دست‌نخورده باقی می‌ماند. در کادرهای قابل ویرایش، نمایش حروف ممکن است هنگام تایپ و در حالت فوکوس، به محدودیت Tkinter ساده‌تر باشد؛ پس از خروج از کادر، متن برای نمایش شکل‌دهی می‌شود.
+
+
+## Screenshots
+
+### Dashboard
+![PajoheshYar Dashboard](screenshots/dashboard.png)
+
+### Resource Management
+![Resource Management](screenshots/resources.png)
+
+### Research Notes
+![Research Notes](screenshots/notes.png)
+
+### Research Reports
+![Research Reports](screenshots/reports.png)
+
